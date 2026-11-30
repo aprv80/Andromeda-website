@@ -13,3 +13,27 @@ const topics = { income: { title: 'A plan for your everyday freedom.', text: 'A 
 document.querySelectorAll('[data-detail]').forEach(button => button.addEventListener('click', () => { if (button.dataset.detail === 'privacy') { openModal('<div class="eyebrow dark">YOUR PRIVACY</div><h2>A little clarity about your data.</h2><p>The website’s calculators, checklist, and risk questionnaire run in your browser. Your inputs and selections are not submitted to a server or added to a client record.</p><p>The Contact page embeds Microsoft Forms. Your browser connects to Microsoft to display the form. Submitted contact details and messages are processed by Microsoft Forms and made available to the firm so we can respond to your inquiry. Please do not submit sensitive personal or financial information.</p><p>This site loads fonts from Google Fonts. Your browser contacts that service to display the fonts. Brand imagery is served with this website. This notice describes the website only; contact the firm for its current client privacy notice.</p>'); return; } const topic = topics[button.dataset.detail]; openModal(`<div class="eyebrow dark">A CONNECTED PLAN</div><h2>${topic.title}</h2><p>${topic.text}</p><p><strong>${topic.question}</strong></p><button class="button modal-action" id="explore">Open the readiness checklist <span>↗</span></button>`); document.querySelector('#explore').addEventListener('click', showPlanner); }));
 function showPlanner() { window.location.href = 'checklists.html'; }
 document.querySelectorAll('[data-planner]').forEach(button => button.addEventListener('click', showPlanner));
+
+const contactDialog = document.querySelector('#contact-dialog');
+const contactTrigger = document.querySelector('#open-contact-form');
+if (contactDialog && contactTrigger && typeof contactDialog.showModal === 'function') {
+    contactTrigger.addEventListener('click', event => {
+        event.preventDefault();
+        const frame = contactDialog.querySelector('iframe');
+        if (!frame.hasAttribute('src')) frame.src = frame.dataset.src;
+        contactDialog.showModal();
+    });
+    contactDialog.querySelector('.modal-close').addEventListener('click', () => contactDialog.close());
+    contactDialog.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            event.preventDefault();
+            contactDialog.close();
+        }
+    });
+    contactDialog.addEventListener('close', () => contactTrigger.focus());
+    contactDialog.addEventListener('click', event => {
+        if (event.target !== contactDialog) return;
+        const rect = contactDialog.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) contactDialog.close();
+    });
+}
