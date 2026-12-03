@@ -1810,8 +1810,21 @@ h2 {
     text-underline-offset: 3px
 }
 
-body:has(#contact-dialog[open]) {
+body:has(#contact-dialog[open], #booking-dialog[open]) {
     overflow: hidden
+}
+
+.consultation-callout {
+    margin-top: 32px;
+    margin-bottom: 0
+}
+
+.booking-dialog {
+    width: min(900px, calc(100% - 24px))
+}
+
+.booking-frame {
+    height: min(600px, 60dvh)
 }
 
 .contact-info {
