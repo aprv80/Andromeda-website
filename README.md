@@ -15,3 +15,11 @@ A GitHub-provided site URL can be used initially; configuring the existing custo
 The website includes phone/email contact options and an embedded Microsoft Forms contact form. Microsoft hosts and processes form responses; the site needs no custom backend. In the form owner's Microsoft Forms settings, enable **Get email notification of each response** to receive submission alerts. The public response form was checked without signing in; notification delivery must be verified by the owner in Microsoft Forms. Earlier Python backend work remains outside this repository and is not used by GitHub Pages.
 
 Apple Command Line Tools are installed on this Mac for Git and Python. Commit and push website edits independently of the app.
+
+## Adding articles
+
+The [Articles page](./articles.html) is linked from every page footer. Until the first article is added, it displays a short empty-state message.
+
+To publish an article, create its full HTML page using the site's shared header, footer, and styles. Copy the commented `article-entry` example in [articles.html](./articles.html) into the `article-list`, newest first. Set its title, brief summary, and both links to the full article; update the read-link's accessible label too. Titles and summaries display on one line, with ellipses for longer text on narrow screens. The empty message hides automatically when entries exist.
+
+Add each local article HTML file and any new public assets explicitly to `PUBLIC_FILES` in [the build script](./tools/build_public_site.py), and add the article URL to [the XML sitemap](./sitemap.xml). Only allowlisted files are included in the public build. Run the build before pushing to `development` for review.
