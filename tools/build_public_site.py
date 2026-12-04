@@ -20,6 +20,8 @@ PUBLIC_FILES = (
     "contact.html",
     "client-portal.html",
     "disclosures.html",
+    "terms-and-conditions.html",
+    "privacy-policy.html",
     "sitemap.html",
     "styles.css",
     "script.js",
