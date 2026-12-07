@@ -16,6 +16,12 @@ The website includes phone/email contact options and an embedded Microsoft Forms
 
 Apple Command Line Tools are installed on this Mac for Git and Python. Commit and push website edits independently of the app.
 
+## Website images and tab icons
+
+Original PNG artwork remains in `assets/` for editing. The public allowlist deploys the small monogram PNG, WebP artwork, and favicon files instead of the full brand board and original decorative PNGs. Every page references the tab icons using relative URLs, compatible with both GitHub project hosting and the custom domain.
+
+To regenerate the derivatives, run `python3 tools/optimize_public_images.py` in an environment with Pillow installed. The script crops the existing logo, preserves the decorative images' dimensions, and writes the optimized derivatives without modifying the originals. The normal public build uses these files directly and does not require Pillow.
+
 ## Adding articles
 
 The [Articles page](./articles.html) is linked from every page footer. Until the first article is added, it displays a short empty-state message.

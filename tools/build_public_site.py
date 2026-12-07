@@ -30,9 +30,11 @@ PUBLIC_FILES = (
     "calculators.js",
     "sitemap.xml",
     "robots.txt",
-    "assets/andromeda-brand-board.png",
-    "assets/andrometa-orbital-1.png",
-    "assets/andrometa-orbital-2.png",
+    "assets/andromeda-monogram.png",
+    "assets/andrometa-orbital-1.webp",
+    "assets/andrometa-orbital-2.webp",
+    "assets/favicon-32.png",
+    "assets/favicon.ico",
     "output/pdf/andromeda-retirement-readiness-checklist.pdf",
 )
 

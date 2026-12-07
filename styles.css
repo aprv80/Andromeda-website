@@ -161,7 +161,7 @@ input:focus-visible {
 .hero-image {
     position: absolute;
     inset: 0;
-    background: url('assets/andrometa-orbital-2.png') center/cover
+    background: url('assets/andrometa-orbital-2.webp') center/cover
 }
 
 .hero-content {
@@ -990,7 +990,7 @@ button:disabled {
 }
 
 .hero-image {
-    background: url('assets/andrometa-orbital-2.png') center/100% 100% no-repeat
+    background: url('assets/andrometa-orbital-2.webp') center/100% 100% no-repeat
 }
 
 .hero-content {
@@ -1311,10 +1311,10 @@ h2 {
     flex-shrink: 0;
     width: 61px;
     height: 49px;
-    background-image: url('assets/andromeda-brand-board.png');
+    background-image: url('assets/andromeda-monogram.png');
     background-repeat: no-repeat;
-    background-size: 307.2px 204.8px;
-    background-position: -59px -8px
+    background-size: contain;
+    background-position: center
 }
 
 .wordmark {
@@ -1391,8 +1391,8 @@ h2 {
     .brand-crest {
         width: 51px;
         height: 43px;
-        background-size: 261.12px 174.08px;
-        background-position: -50px -7px
+        background-size: contain;
+        background-position: center
     }
 
     .header nav {
@@ -1430,8 +1430,8 @@ h2 {
     .brand-crest {
         width: 40px;
         height: 36px;
-        background-size: 215.04px 143.36px;
-        background-position: -42px -6px
+        background-size: contain;
+        background-position: center
     }
 
     .header-cta {
@@ -1726,7 +1726,7 @@ h2 {
 .page-hero {
     margin: 0 22px;
     padding: 65px 7%;
-    background: #f8f7f2 url('assets/andrometa-orbital-2.png') center/cover;
+    background: #f8f7f2 url('assets/andrometa-orbital-2.webp') center/cover;
     border: 1px solid #e4ded0
 }
 

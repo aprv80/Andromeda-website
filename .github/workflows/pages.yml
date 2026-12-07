@@ -2,12 +2,12 @@ name: Publish static website
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
@@ -25,3 +25,45 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Archive deployed website and create Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import shutil
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          shutil.make_archive(
+              "website-public", "zip", "dist/public"
+          )
+
+          notes = (
+              "# Website deployment record\n\n"
+              f"Archive created (UTC): {datetime.now(timezone.utc).isoformat()}\n\n"
+              f"Website: {os.environ['SITE_URL']}\n\n"
+              f"Commit: {os.environ['GITHUB_SHA']}\n\n"
+              f"Triggered by: {os.environ['GITHUB_ACTOR']}\n\n"
+              f"Workflow: {os.environ['GITHUB_SERVER_URL']}/"
+              f"{os.environ['GITHUB_REPOSITORY']}/actions/runs/"
+              f"{os.environ['GITHUB_RUN_ID']}\n\n"
+              "website-public.zip contains the public build deployed "
+              "by this workflow. It does not include rendered screenshots "
+              "or externally hosted forms and calendars.\n"
+          )
+          Path("deployment-record.md").write_text(notes)
+          PY
+
+          sha256sum website-public.zip > SHA256SUMS.txt
+
+          gh release create \
+            "website-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            website-public.zip \
+            deployment-record.md \
+            SHA256SUMS.txt \
+            --target "$GITHUB_SHA" \
+            --title "Website deployment ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            --notes-file deployment-record.md
