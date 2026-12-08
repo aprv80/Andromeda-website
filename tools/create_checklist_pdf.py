@@ -1,7 +1,4 @@
 from pathlib import Path
-import sys
-
-sys.path.insert(0, "/tmp/andromeda_pdf_deps")
 
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_LEFT
@@ -24,31 +21,31 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "output" / "pdf" / "andromeda-retirement-readiness-checklist.pdf"
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
-NAVY = colors.HexColor("#0B2D4A")
+FOREST_GREEN = colors.HexColor("#153D32")
 GOLD = colors.HexColor("#D4AF37")
-CREAM = colors.HexColor("#F8F7F2")
-SLATE = colors.HexColor("#6B7C93")
-LIGHT = colors.HexColor("#E5E7EB")
+CREAM = colors.HexColor("#F3EEE3")
+SLATE = colors.HexColor("#637367")
+LIGHT = colors.HexColor("#DBE2D7")
 WHITE = colors.white
 
 styles = getSampleStyleSheet()
-styles.add(ParagraphStyle(name="Brand", fontName="Helvetica-Bold", fontSize=10, leading=12, tracking=2, textColor=NAVY))
-styles.add(ParagraphStyle(name="CoverTitle", fontName="Times-Roman", fontSize=32, leading=37, textColor=NAVY, spaceAfter=15))
+styles.add(ParagraphStyle(name="Brand", fontName="Helvetica-Bold", fontSize=10, leading=12, tracking=2, textColor=FOREST_GREEN))
+styles.add(ParagraphStyle(name="CoverTitle", fontName="Times-Roman", fontSize=32, leading=37, textColor=FOREST_GREEN, spaceAfter=15))
 styles.add(ParagraphStyle(name="CoverSub", fontName="Helvetica", fontSize=12, leading=18, textColor=SLATE, spaceAfter=14))
-styles.add(ParagraphStyle(name="Section", fontName="Times-Roman", fontSize=22, leading=26, textColor=NAVY, spaceAfter=8, keepWithNext=True))
+styles.add(ParagraphStyle(name="Section", fontName="Times-Roman", fontSize=22, leading=26, textColor=FOREST_GREEN, spaceAfter=8, keepWithNext=True))
 styles.add(ParagraphStyle(name="SectionIntro", fontName="Helvetica", fontSize=9.5, leading=14, textColor=SLATE, spaceAfter=12))
-styles.add(ParagraphStyle(name="Item", fontName="Helvetica", fontSize=9, leading=12.4, textColor=NAVY))
+styles.add(ParagraphStyle(name="Item", fontName="Helvetica", fontSize=9, leading=12.4, textColor=FOREST_GREEN))
 styles.add(ParagraphStyle(name="Small", fontName="Helvetica", fontSize=8, leading=11, textColor=SLATE))
-styles.add(ParagraphStyle(name="Prompt", fontName="Helvetica-Bold", fontSize=9, leading=12, textColor=NAVY, spaceAfter=3))
+styles.add(ParagraphStyle(name="Prompt", fontName="Helvetica-Bold", fontSize=9, leading=12, textColor=FOREST_GREEN, spaceAfter=3))
 styles.add(ParagraphStyle(name="TableHead", fontName="Helvetica-Bold", fontSize=8.5, leading=10, textColor=WHITE))
-styles.add(ParagraphStyle(name="Callout", fontName="Helvetica", fontSize=9.5, leading=14, textColor=NAVY, backColor=CREAM, borderColor=GOLD, borderWidth=0.7, borderPadding=10, spaceAfter=14))
+styles.add(ParagraphStyle(name="Callout", fontName="Helvetica", fontSize=9.5, leading=14, textColor=FOREST_GREEN, backColor=CREAM, borderColor=GOLD, borderWidth=0.7, borderPadding=10, spaceAfter=14))
 styles.add(ParagraphStyle(name="Footer", fontName="Helvetica", fontSize=7.5, leading=9, textColor=SLATE, alignment=TA_CENTER))
 
 
 def header_footer(canvas, doc):
     canvas.saveState()
     width, height = letter
-    canvas.setFillColor(NAVY)
+    canvas.setFillColor(FOREST_GREEN)
     canvas.rect(0, height - 0.3 * inch, width, 0.3 * inch, fill=1, stroke=0)
     canvas.setFillColor(GOLD)
     canvas.circle(0.55 * inch, height - 0.15 * inch, 0.045 * inch, fill=1, stroke=0)
@@ -68,7 +65,7 @@ def checkbox_rows(items):
     for item in items:
         box = Table([[""]], colWidths=[0.14 * inch], rowHeights=[0.14 * inch])
         box.setStyle(TableStyle([
-            ("BOX", (0, 0), (-1, -1), 0.8, NAVY),
+            ("BOX", (0, 0), (-1, -1), 0.8, FOREST_GREEN),
             ("BACKGROUND", (0, 0), (-1, -1), WHITE),
         ]))
         rows.append([box, Paragraph(item, styles["Item"])])
@@ -97,7 +94,7 @@ def note_lines(prompt, count=3):
         rows.append([""])
     table = Table(rows, colWidths=[6.55 * inch], rowHeights=[0.22 * inch] + [0.3 * inch] * count)
     table.setStyle(TableStyle([
-        ("LINEBELOW", (0, 1), (-1, -1), 0.35, colors.HexColor("#B9C1C8")),
+        ("LINEBELOW", (0, 1), (-1, -1), 0.35, colors.HexColor("#B5C3B5")),
         ("LEFTPADDING", (0, 0), (-1, -1), 0),
         ("RIGHTPADDING", (0, 0), (-1, -1), 0),
         ("VALIGN", (0, 0), (-1, -1), "BOTTOM"),
@@ -238,9 +235,9 @@ for _ in range(8):
     action_rows.append(["", "", "", ""])
 action_table = Table(action_rows, colWidths=[3.55 * inch, 1.25 * inch, 1.2 * inch, 0.48 * inch], rowHeights=[0.28 * inch] + [0.45 * inch] * 8)
 action_table.setStyle(TableStyle([
-    ("BACKGROUND", (0, 0), (-1, 0), NAVY),
+    ("BACKGROUND", (0, 0), (-1, 0), FOREST_GREEN),
     ("TEXTCOLOR", (0, 0), (-1, 0), WHITE),
-    ("GRID", (0, 0), (-1, -1), 0.45, colors.HexColor("#B9C1C8")),
+    ("GRID", (0, 0), (-1, -1), 0.45, colors.HexColor("#B5C3B5")),
     ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
     ("LEFTPADDING", (0, 0), (-1, -1), 7),
 ]))
@@ -252,7 +249,7 @@ story += section("Before your first conversation", "You can begin even if every 
     "Confirm the scope, responsibilities, conflicts, services, and compensation before engaging any professional.",
     "Keep final decisions and implementation authority with you unless a separate agreement clearly states otherwise.",
 ])
-story += [Paragraph("Andromeda Retirement Strategies LLC | 713-304-5807 | andromedaretirement.com", styles["Footer"])]
+story += [Paragraph("Andromeda Retirement Strategies LLC | 713-304-5807 | androfinancial.com", styles["Footer"])]
 
 doc.build(story)
 print(OUTPUT)

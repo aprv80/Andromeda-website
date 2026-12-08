@@ -18,9 +18,11 @@ Apple Command Line Tools are installed on this Mac for Git and Python. Commit an
 
 ## Website images and tab icons
 
-Original PNG artwork remains in `assets/` for editing. The public allowlist deploys the small monogram PNG, WebP artwork, and favicon files instead of the full brand board and original decorative PNGs. Every page references the tab icons using relative URLs, compatible with both GitHub project hosting and the custom domain.
+The active palette is forest green (`#153D32`), warm ivory (`#F3EEE3`), and gold (`#D4AF37`), with muted sage (`#637367`) and light stone (`#DBE2D7`). The questions section uses warm ivory. The shared styles apply this palette across all public pages and planning tools; the downloadable checklist uses matching colors.
 
-To regenerate the derivatives, run `python3 tools/optimize_public_images.py` in an environment with Pillow installed. The script crops the existing logo, preserves the decorative images' dimensions, and writes the optimized derivatives without modifying the originals. The normal public build uses these files directly and does not require Pillow.
+Original blue PNG artwork remains in `assets/` for reference. Previous blue web derivatives are preserved in `assets/original-blue/`; earlier standalone logo exports and the public checklist are preserved in `output/original-blue/`. These backups are excluded from the explicit public allowlist. Approved green image sources have `green` in their filenames. The public build deploys only the small active monogram PNG, green WebP artwork, and tab icons. Every page references the tab icons using relative URLs, compatible with both GitHub project hosting and the custom domain.
+
+To regenerate the derivatives, run `python3 tools/optimize_public_images.py` in an environment with Pillow installed. The script uses the green monogram source and decorative PNGs to create optimized derivatives without modifying the originals. To regenerate the public checklist, run `python3 tools/create_checklist_pdf.py` with ReportLab installed (use `reportlab<5` on Python 3.9). The normal public build uses the generated files directly and does not require Pillow or ReportLab.
 
 ## Adding articles
 

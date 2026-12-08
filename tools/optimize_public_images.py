@@ -9,14 +9,17 @@ ASSETS = Path(__file__).resolve().parent.parent / "assets"
 
 
 def main():
-    # Match the original CSS crop at its native resolution; retain transparency.
-    with Image.open(ASSETS / "andromeda-brand-board.png") as board:
-        mark = board.convert("RGBA").crop((295, 40, 600, 285))
+    # Use the approved forest-green mark; retain its transparent background.
+    with Image.open(ASSETS / "andromeda-monogram-green-source.png") as source:
+        mark = source.convert("RGBA")
+        mark = mark.crop(mark.getbbox())
+        mark.thumbnail((305, 245), Image.Resampling.LANCZOS)
     mark.save(ASSETS / "andromeda-monogram.png", optimize=True)
 
     # Square tab icons contain the full mark with a small transparent margin.
-    icon = Image.new("RGBA", (337, 337), (0, 0, 0, 0))
-    icon.paste(mark, (16, 46))
+    edge = max(mark.size) + 32
+    icon = Image.new("RGBA", (edge, edge), (0, 0, 0, 0))
+    icon.paste(mark, ((edge - mark.width) // 2, (edge - mark.height) // 2))
     icon.resize((32, 32), Image.Resampling.LANCZOS).save(
         ASSETS / "favicon-32.png", optimize=True
     )
@@ -24,7 +27,7 @@ def main():
 
     # Keep original dimensions and alpha; only change the delivery encoding.
     for name in ("andrometa-orbital-1", "andrometa-orbital-2"):
-        with Image.open(ASSETS / f"{name}.png") as artwork:
+        with Image.open(ASSETS / f"{name}-green.png") as artwork:
             artwork.save(
                 ASSETS / f"{name}.webp", format="WEBP", quality=88, method=6
             )
