@@ -1736,6 +1736,19 @@ h2 {
     margin: 22px 0
 }
 
+.page-hero.services-hero {
+    background-size: contain;
+    background-position: right center;
+    background-repeat: no-repeat
+}
+
+@media (max-width: 800px) {
+    .page-hero.services-hero {
+        background-position: center bottom;
+        padding-bottom: calc(35.6vw + 20px)
+    }
+}
+
 .page-hero>p {
     max-width: 630px;
     font-size: 16px;
@@ -2495,6 +2508,18 @@ body:has(#contact-dialog[open], #booking-dialog[open]) {
 .planning-promise-heading h2 {
     margin: 10px 0 25px;
     font-size: clamp(25px, 2.5vw, 34px);
+}
+
+.planning-promise-description {
+    max-width: 90ch;
+    margin: 0 0 28px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8
+}
+
+.planning-promise-description strong {
+    color: var(--ink)
 }
 
 .planning-promise-grid {

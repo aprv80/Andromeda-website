@@ -247,7 +247,7 @@ story += section("Before your first conversation", "You can begin even if every 
     "Gather the documents that are easiest to access now.",
     "Avoid emailing sensitive personal or account information through ordinary email.",
     "Confirm the scope, responsibilities, conflicts, services, and compensation before engaging any professional.",
-    "Keep final decisions and implementation authority with you unless a separate agreement clearly states otherwise.",
+    "You retain sole responsibility for deciding whether, when and how to implement recommendations. Andromeda does not execute transactions or exercise investment discretion.",
 ])
 story += [Paragraph("Andromeda Retirement Strategies LLC | 713-304-5807 | androfinancial.com", styles["Footer"])]
 

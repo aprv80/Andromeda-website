@@ -37,8 +37,12 @@ function rothComparison(age, retirementAge, budget, annualPercent, currentTax, r
   const years = retirementAge - age;
   const rate = annualPercent / 100;
   const factor = rate === 0 ? years : Math.expm1(years * Math.log1p(rate)) / rate;
+  const traditionalBeforeTax = budget * factor;
+  const traditionalFutureTax = traditionalBeforeTax * retirementTax / 100;
   return {
-    traditional: budget * factor * (1 - retirementTax / 100),
+    traditionalBeforeTax,
+    traditionalFutureTax,
+    traditional: traditionalBeforeTax - traditionalFutureTax,
     roth: budget * (1 - currentTax / 100) * factor
   };
 }
@@ -90,7 +94,7 @@ if (typeof document !== 'undefined') {
           return;
         }
         const comparison = rothComparison(...values);
-        result.innerHTML = `<p class="result-label">Illustrative after-tax values at age ${values[1]}</p><dl><div><dt>Traditional</dt><dd>${currency(comparison.traditional)}</dd></div><div><dt>Roth</dt><dd>${currency(comparison.roth)}</dd></div><div><dt>Annual pre-tax budget</dt><dd>${currency(values[2])}</dd></div><div><dt>Annual Roth contribution after current tax</dt><dd>${currency(values[2] * (1 - values[4] / 100))}</dd></div></dl><p>Equal pre-tax budgets; year-end contributions. Eligibility and contribution limits are not evaluated.</p>`;
+        result.innerHTML = `<p class="result-label">Illustrative comparison at age ${values[1]}</p><dl><div><dt>Traditional before future tax</dt><dd>${currency(comparison.traditionalBeforeTax)}</dd></div><div><dt>Estimated future tax on Traditional (${values[5]}%)</dt><dd>${currency(comparison.traditionalFutureTax)}</dd></div><div><dt>Traditional after future tax</dt><dd>${currency(comparison.traditional)}</dd></div><div><dt>Roth after tax (qualified withdrawals)</dt><dd>${currency(comparison.roth)}</dd></div><div><dt>Annual pre-tax budget</dt><dd>${currency(values[2])}</dd></div><div><dt>Annual Roth contribution after current tax</dt><dd>${currency(values[2] * (1 - values[4] / 100))}</dd></div></dl><p>Future tax applies your entered withdrawal tax rate to the entire projected Traditional balance and is already deducted from its after-tax value. Equal pre-tax budgets; year-end contributions. Eligibility and contribution limits are not evaluated.</p>`;
       }
     });
   });
