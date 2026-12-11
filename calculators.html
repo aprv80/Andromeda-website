@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Andromeda Retirement Strategies. A thoughtful approach to your next chapter, connecting your financial life with the life you want to live.">
+    <title>Retirement Planning Calculators | Andromeda</title>
+    <link rel="icon" href="assets/favicon.ico?v=forest-green" sizes="any">
+    <link rel="icon" type="image/png" href="assets/favicon-32.png?v=forest-green" sizes="32x32">
+    <link rel="canonical" href="https://androfinancial.com/calculators.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header"><a class="brand" href="index.html" aria-label="Andromeda home"><span class="brand-crest"
+                role="img" aria-label="Andromeda A monogram with gold orbit and star"></span><span
+                class="wordmark">ANDROMEDA<small>RETIREMENT STRATEGIES</small></span></a>
+        <nav aria-label="Main navigation" id="navigation"><a href="index.html#why-andromeda">Why Andromeda</a><a href="retirement-strategies.html">Services</a><a href="calculators.html" aria-current="page">Calculators</a><a href="checklists.html">Checklist</a><a href="risk-questionnaire.html">Risk profile</a><a href="client-portal.html">Client portal</a></nav><a
+            class="button header-cta" href="contact.html">Contact <span>↗</span></a><button class="menu-toggle"
+            aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">☰</button>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="eyebrow dark"><span></span> EXPLORE THE POSSIBILITIES</div>
+            <h1>A few numbers.<br>A starting point.</h1>
+            <p>Compare retirement dates, estimate a spending gap, and explore Roth versus Traditional contributions. These simple illustrations can help frame your questions; they are not a retirement recommendation or a guarantee.</p>
+            <div class="calculator-jumps"><a href="#retirement-timing">Retirement timing ↓</a><a href="#spending-gap">Retirement spending gap ↓</a><a href="#roth-vs-traditional">Roth vs. Traditional ↓</a></div>
+        </section>
+        <div class="calculator-wrap">
+            <p class="calculator-intro">All amounts are in U.S. dollars. Example inputs are illustrative, not recommended assumptions. Your entries stay on this page and are not sent to the firm.</p>
+
+            <section class="calculator" id="retirement-timing">
+                <div class="calculator-heading">
+                    <div class="eyebrow dark">RETIREMENT TIMING</div>
+                    <h2>What changes if you retire later?</h2>
+                    <p>Enter two retirement ages to compare, then see the first age when a rough 4% annual comparison amount reaches your monthly goal. The ages you enter are choices, not calculated answers. Enter balances, contributions, and your goal in today’s dollars.</p>
+                </div>
+                <div class="calculator-layout">
+                    <form data-calculator="retirement-timing">
+                        <div class="calculator-fields">
+                            <label for="timing-age">Current age<input id="timing-age" type="number" value="50" min="18" max="99" step="1" required></label>
+                            <label for="timing-first">First retirement age<input id="timing-first" type="number" value="65" min="19" max="100" step="1" required></label>
+                            <label for="timing-second">Later retirement age<input id="timing-second" type="number" value="67" min="20" max="100" step="1" required></label>
+                            <label for="timing-savings">Current retirement savings ($)<input id="timing-savings" type="number" value="500000" min="0" max="100000000" step="0.01" required></label>
+                            <label for="timing-monthly">Monthly savings ($)<input id="timing-monthly" type="number" value="1500" min="0" max="1000000" step="0.01" required></label>
+                            <label for="timing-goal">Monthly income needed from savings ($)<input id="timing-goal" type="number" value="4000" min="0" max="1000000" step="0.01" required></label>
+                            <label for="timing-return">Assumed annual return after inflation (%)<input id="timing-return" type="number" value="4" min="-50" max="30" step="0.1" required></label>
+                        </div>
+                        <button class="button" type="submit">Compare retirement ages <span>↗</span></button>
+                        <p class="calc-error" id="retirement-timing-error" role="alert"></p>
+                    </form>
+                    <div class="calc-result" id="retirement-timing-result" role="status" aria-live="polite" aria-atomic="true"><p>Enter your assumptions and select Compare retirement ages.</p></div>
+                </div>
+                <details class="calc-assumptions"><summary>Assumptions & limitations</summary><p>The annual return is an effective, inflation-adjusted return converted to a monthly rate. Contributions occur at each month’s end and stay constant in today’s purchasing power, which means their dollar amount would rise with inflation. The monthly comparison amount equals the projected balance × 4% ÷ 12. The benchmark checks each whole age through 100 and reports the first age when that comparison amount reaches the goal. The 4% rate is only a rough illustration, not a recommended withdrawal rate or reliable paycheck. The model assumes the same constant return throughout and does not simulate withdrawals, market volatility, sequence risk, taxes, fees, Social Security, pensions, or longevity. It cannot determine whether either retirement date is affordable. The goal is the amount needed from investments before taxes.</p></details>
+                <a class="text-link" href="contact.html">Discuss your retirement timing ↗</a>
+            </section>
+
+            <section class="calculator" id="spending-gap">
+                <div class="calculator-heading">
+                    <div class="eyebrow dark">RETIREMENT SPENDING</div>
+                    <h2>What might savings need to cover?</h2>
+                    <p>Project today’s spending to a future year, then subtract expected monthly income from Social Security, pensions, or other non-portfolio sources. Enter income amounts in that future year’s dollars, after estimated taxes.</p>
+                </div>
+                <div class="calculator-layout">
+                    <form data-calculator="spending-gap">
+                        <div class="calculator-fields">
+                            <label for="gap-spending">Monthly spending today, after taxes ($)<input id="gap-spending" type="number" value="6000" min="0" max="1000000" step="0.01" required></label>
+                            <label for="gap-years">Years from now<input id="gap-years" type="number" value="10" min="0" max="60" step="1" required></label>
+                            <label for="gap-inflation">Assumed annual inflation (%)<input id="gap-inflation" type="number" value="3.5" min="0" max="20" step="0.1" required></label>
+                            <label for="gap-social-security">Monthly Social Security then, after tax ($)<input id="gap-social-security" type="number" value="2500" min="0" max="1000000" step="0.01" required></label>
+                            <label for="gap-pension">Monthly pension then, after tax ($)<input id="gap-pension" type="number" value="0" min="0" max="1000000" step="0.01" required></label>
+                            <label for="gap-other">Other monthly income then, after tax ($)<input id="gap-other" type="number" value="0" min="0" max="1000000" step="0.01" required></label>
+                        </div>
+                        <button class="button" type="submit">Estimate spending gap <span>↗</span></button>
+                        <p class="calc-error" id="spending-gap-error" role="alert"></p>
+                    </form>
+                    <div class="calc-result" id="spending-gap-result" role="status" aria-live="polite" aria-atomic="true"><p>Enter your assumptions and select Estimate spending gap.</p></div>
+                </div>
+                <details class="calc-assumptions"><summary>Assumptions & limitations</summary><p>Projected monthly spending equals today’s spending × (1 + inflation rate) for the selected number of years. The calculator does not increase the income amounts you enter; enter each one in dollars expected for that future year. Social Security estimates may be presented in today’s or future dollars, so check which you are using. Pension payments may not rise with inflation. Taxes are not calculated; use estimated after-tax income and spending. The monthly gap is projected spending minus the entered income amounts. It does not determine the savings balance needed to cover that gap or account for changing costs, benefits, or taxes over retirement.</p></details>
+                <p class="calculator-source">For a benefit estimate based on your earnings record, visit <a href="https://www.ssa.gov/prepare/get-benefits-estimate" target="_blank" rel="noopener noreferrer">Social Security’s benefit estimator ↗</a>.</p>
+                <a class="text-link" href="contact.html">Discuss your retirement income ↗</a>
+            </section>
+
+            <section class="calculator" id="roth-vs-traditional">
+                <div class="calculator-heading">
+                    <div class="eyebrow dark">CONTRIBUTION COMPARISON</div>
+                    <h2>Roth vs. Traditional contributions</h2>
+                    <p>Compare future after-tax values using the same annual pre-tax savings budget. This compares contributions, not a conversion of an existing account.</p>
+                </div>
+                <div class="calculator-layout">
+                    <form data-calculator="roth-vs-traditional">
+                        <div class="calculator-fields">
+                            <label for="roth-age">Current age<input id="roth-age" type="number" value="30" min="18" max="99" step="1" required></label>
+                            <label for="roth-retire">Retirement age<input id="roth-retire" type="number" value="65" min="19" max="100" step="1" required></label>
+                            <label for="roth-budget">Annual pre-tax savings budget ($)<input id="roth-budget" type="number" value="6500" min="0" max="1000000" step="0.01" required></label>
+                            <label for="roth-return">Assumed annual return (%)<input id="roth-return" type="number" value="7" min="0" max="30" step="0.1" required></label>
+                            <label for="roth-tax-now">Current tax rate on contributions (%)<input id="roth-tax-now" type="number" value="22" min="0" max="100" step="0.1" required></label>
+                            <label for="roth-tax-later">Tax rate on Traditional withdrawals (%)<input id="roth-tax-later" type="number" value="15" min="0" max="100" step="0.1" required></label>
+                        </div>
+                        <button class="button" type="submit">Compare contributions <span>↗</span></button>
+                        <p class="calc-error" id="roth-vs-traditional-error" role="alert"></p>
+                    </form>
+                    <div class="calc-result" id="roth-vs-traditional-result" role="status" aria-live="polite" aria-atomic="true"><p>Enter your assumptions and select Compare contributions.</p></div>
+                </div>
+                <details class="calc-assumptions"><summary>Assumptions & limitations</summary><p>Assumes year-end contributions, constant annual growth, and no starting balance. Traditional invests the full pre-tax budget and applies the entered withdrawal tax rate to the entire future balance. Roth invests the budget after current taxes and assumes qualified tax-free withdrawals. The two scenarios use the same pre-tax budget, not equal contribution amounts. Results are future dollars before fees and without inflation adjustment. The model assumes deductible Traditional contributions and Roth eligibility; it does not enforce contribution limits, income limits, plan rules, early-withdrawal penalties, required minimum distributions, or changes in tax law. The input budget is not a permitted contribution limit. This is not tax advice.</p></details>
+                <a class="text-link" href="contact.html">Discuss Roth and Traditional choices ↗</a>
+            </section>
+
+            <section class="page-callout"><h2>Your retirement is more than a calculation.</h2><p>Timing, taxes, healthcare, investment risk, and personal priorities need a closer look. Contact the firm to discuss a planning engagement.</p><a class="button" href="contact.html">Contact Andromeda <span>↗</span></a></section>
+            <p class="calculator-source">For another savings illustration, see <a href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" target="_blank" rel="noopener noreferrer">Investor.gov’s compound interest calculator ↗</a>. Different compounding assumptions can produce different results.</p>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-main"><a class="brand" href="index.html"><span class="brand-crest" role="img"
+                    aria-label="Andromeda A monogram with gold orbit and star"></span><span
+                    class="wordmark">ANDROMEDA<small>RETIREMENT STRATEGIES</small></span></a>
+            <p>A thoughtful plan for a life well lived.</p>
+            <div class="footer-links"><a href="articles.html">Articles</a><a href="retirement-strategies.html">Services</a><a href="checklists.html">Checklist</a><a href="risk-questionnaire.html">Risk profile</a><a href="calculators.html">Calculators</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="footer-bottom"><span>© <span id="year"></span> Andromeda Retirement Strategies LLC. <small class="site-version">Website v1.0.0</small></span>
+            <p>Information is general and educational. Investing involves risk; projections are not guarantees.</p><nav class="footer-legal" aria-label="Website policies"><a class="footer-disclosures"
+                href="disclosures.html">Important information</a><a class="footer-disclosures"
+                href="sitemap.html">Sitemap</a><a class="footer-disclosures" href="terms-and-conditions.html">Terms and Conditions</a><a class="footer-disclosures" href="privacy-policy.html">Privacy Policy</a></nav>
+        </div>
+    </footer>
+    <dialog id="modal"><button class="modal-close" aria-label="Close dialog">×</button>
+        <div id="modal-content"></div>
+    </dialog>
+    <script src="script.js"></script>
+    <script src="calculators.js?v=2"></script>
+</body>
+
+</html>

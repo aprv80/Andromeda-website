@@ -1,0 +1,80 @@
+# Install as .github/workflows/pages.yml in aprv80/Andromeda-website only.
+name: Publish static website
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [public-site-updated]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.repository == 'aprv80/Andromeda-website' && github.ref == 'refs/heads/Main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Validate requested public commit
+        env:
+          PUBLIC_COMMIT: ${{ github.event.client_payload.commit || github.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, re
+          if not re.fullmatch(r"[0-9a-f]{40}", os.environ["PUBLIC_COMMIT"]):
+              raise SystemExit("A full public commit SHA is required.")
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.client_payload.commit || github.sha }}
+      - name: Verify and stage approved build
+        run: python3 .github/scripts/stage_public_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/public
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Archive deployed website and create Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          PUBLIC_COMMIT=$(git rev-parse HEAD)
+          export PUBLIC_COMMIT
+          python3 - <<'PY'
+          import json, os, shutil
+          from datetime import datetime, timezone
+          from pathlib import Path
+          manifest = json.loads(Path("public-build-manifest.json").read_text())
+          shutil.make_archive("website-public", "zip", "dist/public")
+          notes = (
+              "# Website deployment record\n\n"
+              f"Archive created (UTC): {datetime.now(timezone.utc).isoformat()}\n\n"
+              f"Website: {os.environ['SITE_URL']}\n\n"
+              f"Public commit: {os.environ['PUBLIC_COMMIT']}\n\n"
+              f"Private source commit: {manifest['source_commit']}\n\n"
+              f"Publish requested by: {manifest['requested_by']}\n\n"
+              f"Source build created (UTC): {manifest['built_at_utc']}\n\n"
+              f"Deployment workflow: {os.environ['GITHUB_SERVER_URL']}/"
+              f"{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}\n\n"
+              "website-public.zip contains exactly the verified public build. "
+              "The manifest lists file hashes and sizes. This archive excludes "
+              "private source files, internal cheatsheets, rendered screenshots "
+              "and externally hosted forms/calendars.\n"
+          )
+          Path("deployment-record.md").write_text(notes)
+          PY
+          sha256sum website-public.zip public-build-manifest.json deployment-record.md > SHA256SUMS.txt
+          gh release create \
+            "website-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            website-public.zip deployment-record.md public-build-manifest.json SHA256SUMS.txt \
+            --target "$PUBLIC_COMMIT" \
+            --title "Website deployment ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            --notes-file deployment-record.md

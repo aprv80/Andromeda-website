@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "source_commit": "5a50e31ea591391aa92ada5403334fd0a4b7f399",
+  "requested_by": "aprv80",
+  "built_at_utc": "2026-12-11T17:10:51.672103+00:00",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "3287bd1177037011400f459970cbc09b290528a6de5712db965021590e886631",
+      "bytes": 20532
+    },
+    {
+      "path": "about.html",
+      "sha256": "44583125c09f3d6a8d66c441038082e9e63d1349fb2222989498fa19a8606dc7",
+      "bytes": 6035
+    },
+    {
+      "path": "articles.html",
+      "sha256": "8e18f141cacd89da1dcb5998fc8e7c131888c53463d1c276baaeb8311db72e0b",
+      "bytes": 6023
+    },
+    {
+      "path": "college-and-retirement-planning.html",
+      "sha256": "5bd989baff1bc3042212dcd2e0070b80dd017b650c8070c583c8c3129d9013ae",
+      "bytes": 10712
+    },
+    {
+      "path": "roth-conversion-ladders.html",
+      "sha256": "31aaf0619f1b9d8ddc0187cc19d8511f58191cc1956a716cf26b4d4825ad5bd3",
+      "bytes": 10807
+    },
+    {
+      "path": "retirement-strategies.html",
+      "sha256": "ea95792c71de0fab611d214ca77635a52c1408073672f0cced2183792d92bdf7",
+      "bytes": 18382
+    },
+    {
+      "path": "checklists.html",
+      "sha256": "29f2634ee409f896cb36561ce7b52b2dc8b48dff9a3845f6bcea45d3240f0cef",
+      "bytes": 7205
+    },
+    {
+      "path": "risk-questionnaire.html",
+      "sha256": "26a56ccac9cfe6940ada4ee645810aee422362016d7cfd17d6e4b9cc328d17b8",
+      "bytes": 8254
+    },
+    {
+      "path": "calculators.html",
+      "sha256": "362376fb3ec6a69c364bde45a9c3ddcdeb3ad0374ca8199d9fe2497d6445cbdf",
+      "bytes": 15261
+    },
+    {
+      "path": "contact.html",
+      "sha256": "cad032868fd9b6ebf5a2ae7d90e60983e20d08b04358e1b8e37ef9f9cc05d2a5",
+      "bytes": 10282
+    },
+    {
+      "path": "client-portal.html",
+      "sha256": "abcaaec35e152f467b0df3fba6ba808ae0be47c296738462f557cdfaf60e45a5",
+      "bytes": 4332
+    },
+    {
+      "path": "disclosures.html",
+      "sha256": "3fb5f49797911f7cb97599a88e1c0d70a36f11aa144c929665a657e10a08778b",
+      "bytes": 5069
+    },
+    {
+      "path": "terms-and-conditions.html",
+      "sha256": "c0d3931cfab3f24a8b73e568343da9cba816bf83132cf0e96bfc621f55687934",
+      "bytes": 7921
+    },
+    {
+      "path": "privacy-policy.html",
+      "sha256": "41d0ed0c3922cd20772caedf8a1f04765066773d6633292b1b456f29897459dd",
+      "bytes": 12088
+    },
+    {
+      "path": "sitemap.html",
+      "sha256": "4b9bf08703db5c9105cfce611330931eea8ecab4d86e09808af499c51fe5eed8",
+      "bytes": 6950
+    },
+    {
+      "path": "styles.css",
+      "sha256": "1b5d4360617fdebc154b1894c845e4ec98a8bafd8040b106674b7fbe6a0226f9",
+      "bytes": 49549
+    },
+    {
+      "path": "script.js",
+      "sha256": "8e70452116c6d18a9ef137a43fc7a237f27216e25a8f69b2688f17fc64ca7829",
+      "bytes": 5179
+    },
+    {
+      "path": "checklists.js",
+      "sha256": "95bb51755c7b107372e888650ae4a2b69b0d80ea7fdb0014d686b89d26c9877e",
+      "bytes": 870
+    },
+    {
+      "path": "risk-questionnaire.js",
+      "sha256": "2769f67729af406f15b47de5275119c901457e11878fb6e1e8d2069df0db1853",
+      "bytes": 2871
+    },
+    {
+      "path": "calculators.js",
+      "sha256": "a37cd24790a4cf91fa8450ca1f0d9ddecc6118ff7ba8df57a0748d3f3d8a15f1",
+      "bytes": 6990
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "654aab7d3a1e428bdaae9757f635f8fa26c30a3f953e2ea58d4a77d1cae8fe39",
+      "bytes": 1112
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "2160d230937197d20840ceeee1b8131358ad96916995279cc43e42a29a397ffd",
+      "bytes": 72
+    },
+    {
+      "path": "assets/andromeda-monogram.png",
+      "sha256": "e73388df04855ee6952a3dae8fe613796a60fe6e75e55cc97944fefea80be041",
+      "bytes": 25005
+    },
+    {
+      "path": "assets/andrometa-orbital-1.webp",
+      "sha256": "08382bede3633f8ae7924210c89e69f9649b5bbadb645024192d9da8730e6901",
+      "bytes": 25696
+    },
+    {
+      "path": "assets/andrometa-orbital-2.webp",
+      "sha256": "b0720805b4b2762eb14ec9abcd0d389deffcdcb1880d7a2ecb6c4c58d4ccd15d",
+      "bytes": 24392
+    },
+    {
+      "path": "assets/favicon-32.png",
+      "sha256": "8f8032ed482991d24f1be58b220be3cbe6e87df2a63ad28f2f3768e36f6782df",
+      "bytes": 1333
+    },
+    {
+      "path": "assets/favicon.ico",
+      "sha256": "81acda3ec11f4d7216df77b9c72e1d51f451d8135b8b33c18af5ce99f1df2b82",
+      "bytes": 4232
+    },
+    {
+      "path": "output/pdf/andromeda-retirement-readiness-checklist.pdf",
+      "sha256": "4e6256f298a40cd77ecd2350a549cbca1cea2ebaf466e470543570e8745e19a4",
+      "bytes": 16010
+    }
+  ]
+}

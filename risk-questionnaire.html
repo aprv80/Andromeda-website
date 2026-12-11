@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Answer five questions to explore a preliminary investment risk-tolerance profile for educational purposes.">
+  <title>Investment Risk-Tolerance Questionnaire | Andromeda</title>
+    <link rel="icon" href="assets/favicon.ico?v=forest-green" sizes="any">
+    <link rel="icon" type="image/png" href="assets/favicon-32.png?v=forest-green" sizes="32x32">
+    <link rel="canonical" href="https://androfinancial.com/risk-questionnaire.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="Andromeda home"><span class="brand-crest" role="img" aria-label="Andromeda A monogram with gold orbit and star"></span><span class="wordmark">ANDROMEDA<small>RETIREMENT STRATEGIES</small></span></a>
+    <nav aria-label="Main navigation" id="navigation"><a href="index.html#why-andromeda">Why Andromeda</a><a href="index.html#approach">Our approach</a><a href="calculators.html">Calculators</a><a href="checklists.html">Checklist</a><a href="risk-questionnaire.html" aria-current="page">Risk profile</a><a href="client-portal.html">Client portal</a></nav>
+    <a class="button header-cta" href="contact.html">Contact <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">☰</button>
+  </header>
+  <main>
+    <section class="page-hero resource-hero">
+      <div class="eyebrow dark"><span></span> FIVE-QUESTION EXPLORER</div>
+      <h1>How do you relate<br>to investment risk?</h1>
+      <p>Your comfort with losses is only part of the picture. This short questionnaire also considers time horizon and your financial capacity to absorb a decline.</p>
+    </section>
+    <div class="risk-layout">
+      <form id="risk-questionnaire" class="risk-form">
+        <fieldset>
+          <legend><span>01</span> When do you expect to make the first substantial withdrawal from these investments?</legend>
+          <label><input type="radio" name="time" value="1" required> Already withdrawing or within one year</label>
+          <label><input type="radio" name="time" value="2"> 1 to 3 years</label>
+          <label><input type="radio" name="time" value="3"> 4 to 6 years</label>
+          <label><input type="radio" name="time" value="4"> 7 to 9 years</label>
+          <label><input type="radio" name="time" value="5"> 10 years or more</label>
+        </fieldset>
+        <fieldset>
+          <legend><span>02</span> If your portfolio declined 20% during a broad market downturn, what would you most likely do?</legend>
+          <label><input type="radio" name="decline" value="1" required> Sell all riskier investments</label>
+          <label><input type="radio" name="decline" value="2"> Sell some riskier investments</label>
+          <label><input type="radio" name="decline" value="3"> Hold the portfolio and wait</label>
+          <label><input type="radio" name="decline" value="4"> Rebalance or invest a little more</label>
+          <label><input type="radio" name="decline" value="5"> Invest substantially more</label>
+        </fieldset>
+        <fieldset>
+          <legend><span>03</span> What temporary one-year decline could you tolerate without abandoning your plan?</legend>
+          <label><input type="radio" name="loss" value="1" required> Less than 5%</label>
+          <label><input type="radio" name="loss" value="2"> 5% to 10%</label>
+          <label><input type="radio" name="loss" value="3"> 10% to 15%</label>
+          <label><input type="radio" name="loss" value="4"> 15% to 25%</label>
+          <label><input type="radio" name="loss" value="5"> More than 25%</label>
+        </fieldset>
+        <fieldset>
+          <legend><span>04</span> How dependent are you on this portfolio for near-term living expenses?</legend>
+          <label><input type="radio" name="capacity" value="1" required> Highly dependent, with little cash reserve</label>
+          <label><input type="radio" name="capacity" value="2"> Meaningfully dependent within three years</label>
+          <label><input type="radio" name="capacity" value="3"> Some withdrawals expected, with moderate reserves</label>
+          <label><input type="radio" name="capacity" value="4"> Limited near-term dependence and solid reserves</label>
+          <label><input type="radio" name="capacity" value="5"> No near-term dependence and substantial reserves</label>
+        </fieldset>
+        <fieldset>
+          <legend><span>05</span> Which statement best reflects your priority for this portfolio?</legend>
+          <label><input type="radio" name="priority" value="1" required> Preserve value even if long-term growth is low</label>
+          <label><input type="radio" name="priority" value="2"> Favor stability with limited growth</label>
+          <label><input type="radio" name="priority" value="3"> Balance stability and long-term growth</label>
+          <label><input type="radio" name="priority" value="4"> Favor growth while accepting meaningful declines</label>
+          <label><input type="radio" name="priority" value="5"> Maximize long-term growth despite substantial declines</label>
+        </fieldset>
+        <div class="risk-actions"><button class="button" type="submit">See my preliminary profile <span>↗</span></button><button class="plain-action" id="risk-reset" type="button">Start over</button></div>
+      </form>
+      <aside>
+        <div class="calc-result risk-result" id="risk-result" role="status" aria-live="polite" tabindex="-1"><p>Answer all five questions to see a preliminary risk profile.</p></div>
+        <div class="risk-context"><h2>What this result can—and cannot—tell you</h2><p>Risk tolerance reflects your willingness to accept uncertainty and loss. A suitable strategy also depends on financial capacity, required withdrawals, goals, taxes, investment experience, and the return needed to support the plan.</p><p>Your answers are calculated in this browser. They are not submitted, stored, or added to a client record.</p><a class="text-link" href="checklists.html">Continue with the retirement checklist ↗</a></div>
+      </aside>
+    </div>
+    <p class="resource-disclaimer">This questionnaire is an educational screening tool. It is not a formal client risk assessment, investment recommendation, promise of performance, or substitute for a complete review of your circumstances.</p>
+  </main>
+  <footer><div class="footer-main"><a class="brand" href="index.html"><span class="brand-crest" role="img" aria-label="Andromeda A monogram with gold orbit and star"></span><span class="wordmark">ANDROMEDA<small>RETIREMENT STRATEGIES</small></span></a><p>A thoughtful plan for a life well lived.</p><div class="footer-links"><a href="articles.html">Articles</a><a href="checklists.html">Checklist</a><a href="risk-questionnaire.html">Risk profile</a><a href="calculators.html">Calculators</a><a href="contact.html">Contact</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Andromeda Retirement Strategies LLC. <small class="site-version">Website v1.0.0</small></span><p>Information is general and educational. Investing involves risk; projections are not guarantees.</p><nav class="footer-legal" aria-label="Website policies"><a class="footer-disclosures" href="disclosures.html">Important information</a><a class="footer-disclosures" href="sitemap.html">Sitemap</a><a class="footer-disclosures" href="terms-and-conditions.html">Terms and Conditions</a><a class="footer-disclosures" href="privacy-policy.html">Privacy Policy</a></nav></div></footer>
+  <dialog id="modal"><button class="modal-close" aria-label="Close dialog">×</button><div id="modal-content"></div></dialog>
+  <script src="script.js"></script>
+  <script src="risk-questionnaire.js"></script>
+</body>
+</html>
