@@ -1,82 +1,82 @@
 {
   "schema_version": 1,
-  "source_commit": "5a50e31ea591391aa92ada5403334fd0a4b7f399",
+  "source_commit": "eacea9e47e65b68265e1d2042ac396744a9f9573",
   "requested_by": "aprv80",
-  "built_at_utc": "2026-12-11T17:10:51.672103+00:00",
+  "built_at_utc": "2026-12-13T02:39:49.338570+00:00",
   "files": [
     {
       "path": "index.html",
-      "sha256": "3287bd1177037011400f459970cbc09b290528a6de5712db965021590e886631",
-      "bytes": 20532
+      "sha256": "2e7cf352cf9d96f74a43a81f2864caac9a1d512e4cedcbbc1ca5c80d6ab73aff",
+      "bytes": 21235
     },
     {
       "path": "about.html",
-      "sha256": "44583125c09f3d6a8d66c441038082e9e63d1349fb2222989498fa19a8606dc7",
-      "bytes": 6035
+      "sha256": "12d7244c24d15e090ac561010f4d7509fa170ab12e731792a6ce3cec416b1dec",
+      "bytes": 6173
     },
     {
       "path": "articles.html",
-      "sha256": "8e18f141cacd89da1dcb5998fc8e7c131888c53463d1c276baaeb8311db72e0b",
+      "sha256": "1f0abf5936e071d01e331664f65890d40c269a0731c2be3da6fe6f907f8fd83d",
       "bytes": 6023
     },
     {
       "path": "college-and-retirement-planning.html",
-      "sha256": "5bd989baff1bc3042212dcd2e0070b80dd017b650c8070c583c8c3129d9013ae",
+      "sha256": "903dc474e1cdc4575f591605ef588c04b0771437b1c1fad27ebd2cf4bc97ffba",
       "bytes": 10712
     },
     {
       "path": "roth-conversion-ladders.html",
-      "sha256": "31aaf0619f1b9d8ddc0187cc19d8511f58191cc1956a716cf26b4d4825ad5bd3",
+      "sha256": "efdfd4e4aa26f172c932b8b2a8a0b9c10c5b1789b2825f99ee37c934337a2bdf",
       "bytes": 10807
     },
     {
       "path": "retirement-strategies.html",
-      "sha256": "ea95792c71de0fab611d214ca77635a52c1408073672f0cced2183792d92bdf7",
-      "bytes": 18382
+      "sha256": "67235d1152b5bdbabf9f323de6a4c95c6633ebac4233b7c5158398d6bf071bdb",
+      "bytes": 18388
     },
     {
       "path": "checklists.html",
-      "sha256": "29f2634ee409f896cb36561ce7b52b2dc8b48dff9a3845f6bcea45d3240f0cef",
+      "sha256": "4d3e7c0c467f226326068c9830ce076b0e4efdc69883e76d90b744a12aac1897",
       "bytes": 7205
     },
     {
       "path": "risk-questionnaire.html",
-      "sha256": "26a56ccac9cfe6940ada4ee645810aee422362016d7cfd17d6e4b9cc328d17b8",
+      "sha256": "026e7f8dec518089f9e637aaa3577b9fa253fb7470fd2a3e0f893f000c8d8cba",
       "bytes": 8254
     },
     {
       "path": "calculators.html",
-      "sha256": "362376fb3ec6a69c364bde45a9c3ddcdeb3ad0374ca8199d9fe2497d6445cbdf",
+      "sha256": "6141534ed857640f78ac77500f68525422775aec31f76e42c9b35d9fd6aee783",
       "bytes": 15261
     },
     {
       "path": "contact.html",
-      "sha256": "cad032868fd9b6ebf5a2ae7d90e60983e20d08b04358e1b8e37ef9f9cc05d2a5",
-      "bytes": 10282
+      "sha256": "7fb2e2dceb050719dcac5b874e44062c874ca818e19b29c5134b5182225790c0",
+      "bytes": 10422
     },
     {
       "path": "client-portal.html",
-      "sha256": "abcaaec35e152f467b0df3fba6ba808ae0be47c296738462f557cdfaf60e45a5",
+      "sha256": "e7e959f3c568756ec8d99b41cf4ed4f59cba3b6b8d1376705359114ceaa53256",
       "bytes": 4332
     },
     {
       "path": "disclosures.html",
-      "sha256": "3fb5f49797911f7cb97599a88e1c0d70a36f11aa144c929665a657e10a08778b",
-      "bytes": 5069
+      "sha256": "59cdd9deff79f5eaf9a9a56eaf29021c07bd18c8e53415a6883202170ad9a9d3",
+      "bytes": 5000
     },
     {
       "path": "terms-and-conditions.html",
-      "sha256": "c0d3931cfab3f24a8b73e568343da9cba816bf83132cf0e96bfc621f55687934",
+      "sha256": "30517c3e9099e0c429c5337f0b02eab21bfe7f239d3771f9262478448b8dcd70",
       "bytes": 7921
     },
     {
       "path": "privacy-policy.html",
-      "sha256": "41d0ed0c3922cd20772caedf8a1f04765066773d6633292b1b456f29897459dd",
+      "sha256": "fb6173ca687764214d0f56054e40566c05bdfba8a9e3363c85fe96faba36b717",
       "bytes": 12088
     },
     {
       "path": "sitemap.html",
-      "sha256": "4b9bf08703db5c9105cfce611330931eea8ecab4d86e09808af499c51fe5eed8",
+      "sha256": "226d2ac178b7efef6d8ca3223d61b2f78600370dc5b6bd739b31334234bb3a59",
       "bytes": 6950
     },
     {
@@ -141,8 +141,8 @@
     },
     {
       "path": "output/pdf/andromeda-retirement-readiness-checklist.pdf",
-      "sha256": "4e6256f298a40cd77ecd2350a549cbca1cea2ebaf466e470543570e8745e19a4",
-      "bytes": 16010
+      "sha256": "9d5d8eab661c22a7f8f9362f1b4fb6f4222b7d412904ada9568571265c87937f",
+      "bytes": 1679273
     }
   ]
 }
