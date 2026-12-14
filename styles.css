@@ -2018,6 +2018,27 @@ body:has(#contact-dialog[open], #booking-dialog[open]) {
     font-size: 12px
 }
 
+.calculator-example {
+    margin: 22px 0 0;
+    padding: 16px 20px;
+    border-left: 3px solid var(--gold, #D4AF37);
+    background: var(--cream, #F3EEE3);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 900px;
+}
+
+.calculator-questions p {
+    max-width: 900px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.calculator-questions h3 {
+    margin: 24px 0 8px;
+    font-size: 18px;
+}
+
 .calc-assumptions summary {
     cursor: pointer
 }

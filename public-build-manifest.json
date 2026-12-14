@@ -1,88 +1,88 @@
 {
   "schema_version": 1,
-  "source_commit": "eacea9e47e65b68265e1d2042ac396744a9f9573",
+  "source_commit": "cbda18b85e485c7d9e1a694bc9599c7b7f015dcc",
   "requested_by": "aprv80",
-  "built_at_utc": "2026-12-13T02:39:49.338570+00:00",
+  "built_at_utc": "2026-12-14T13:47:42.625305+00:00",
   "files": [
     {
       "path": "index.html",
-      "sha256": "2e7cf352cf9d96f74a43a81f2864caac9a1d512e4cedcbbc1ca5c80d6ab73aff",
+      "sha256": "73cb1ea15841fb97ba964cbc63ad72d2ab4234a8147798fff13a20e1beb9e922",
       "bytes": 21235
     },
     {
       "path": "about.html",
-      "sha256": "12d7244c24d15e090ac561010f4d7509fa170ab12e731792a6ce3cec416b1dec",
+      "sha256": "493a8153ee3aadbf3798cab4e1f1520ddc58b278c2ed3eb486520436c4f5631a",
       "bytes": 6173
     },
     {
       "path": "articles.html",
-      "sha256": "1f0abf5936e071d01e331664f65890d40c269a0731c2be3da6fe6f907f8fd83d",
-      "bytes": 6023
+      "sha256": "f5114f7d4d2959f17f915720870393a8b8c7410f9eaa38de5ff5eeca4d6405b9",
+      "bytes": 6075
     },
     {
       "path": "college-and-retirement-planning.html",
-      "sha256": "903dc474e1cdc4575f591605ef588c04b0771437b1c1fad27ebd2cf4bc97ffba",
+      "sha256": "09160a6eb3070749a878d32d22c1edefdc81a04d77a1a5bd9edc4d9578fc841a",
       "bytes": 10712
     },
     {
       "path": "roth-conversion-ladders.html",
-      "sha256": "efdfd4e4aa26f172c932b8b2a8a0b9c10c5b1789b2825f99ee37c934337a2bdf",
+      "sha256": "dd48204bc4e289f75dd8defd4ca533c51fcde0ea0fe27f0998df6545e266b0d3",
       "bytes": 10807
     },
     {
       "path": "retirement-strategies.html",
-      "sha256": "67235d1152b5bdbabf9f323de6a4c95c6633ebac4233b7c5158398d6bf071bdb",
+      "sha256": "322758814b068c5f58269f98825c9a14c1721f51fe1ac37f70d071f868de024e",
       "bytes": 18388
     },
     {
       "path": "checklists.html",
-      "sha256": "4d3e7c0c467f226326068c9830ce076b0e4efdc69883e76d90b744a12aac1897",
-      "bytes": 7205
+      "sha256": "ef14d705ba751806c65a662aaf346164944d5409708393e968f1da428fcfe192",
+      "bytes": 7233
     },
     {
       "path": "risk-questionnaire.html",
-      "sha256": "026e7f8dec518089f9e637aaa3577b9fa253fb7470fd2a3e0f893f000c8d8cba",
-      "bytes": 8254
+      "sha256": "3cd18fdf50297a58bbbc0b95c69555193959f242cd8dbc9a22ba707523893926",
+      "bytes": 8310
     },
     {
       "path": "calculators.html",
-      "sha256": "6141534ed857640f78ac77500f68525422775aec31f76e42c9b35d9fd6aee783",
-      "bytes": 15261
+      "sha256": "e8ff8aa50ae9cf6f90bfd76fbd178ccd1c41d7dc3563cfa085e7caca20115fae",
+      "bytes": 18331
     },
     {
       "path": "contact.html",
-      "sha256": "7fb2e2dceb050719dcac5b874e44062c874ca818e19b29c5134b5182225790c0",
+      "sha256": "dc4ed8ae01167a9e9bf224ecf16e661e24acd10a5aff3cd02795e2445836df24",
       "bytes": 10422
     },
     {
       "path": "client-portal.html",
-      "sha256": "e7e959f3c568756ec8d99b41cf4ed4f59cba3b6b8d1376705359114ceaa53256",
+      "sha256": "4017fe341a372457455d5e5bed2f6c13228b61780f5645694b235457bc0c1021",
       "bytes": 4332
     },
     {
       "path": "disclosures.html",
-      "sha256": "59cdd9deff79f5eaf9a9a56eaf29021c07bd18c8e53415a6883202170ad9a9d3",
-      "bytes": 5000
+      "sha256": "2e60cee325c099df8d21697abaf33bbd7dec4f9ce554664d2eb0e564411453d1",
+      "bytes": 5050
     },
     {
       "path": "terms-and-conditions.html",
-      "sha256": "30517c3e9099e0c429c5337f0b02eab21bfe7f239d3771f9262478448b8dcd70",
+      "sha256": "bfd38962111d66b756ad14f4935763de15908778dbd14fb2edc3ed6c5257a4b1",
       "bytes": 7921
     },
     {
       "path": "privacy-policy.html",
-      "sha256": "fb6173ca687764214d0f56054e40566c05bdfba8a9e3363c85fe96faba36b717",
+      "sha256": "b36cc8277804e817c42f898b8a97e1e47c55d8555a66f34a4a088a71240d5cb4",
       "bytes": 12088
     },
     {
       "path": "sitemap.html",
-      "sha256": "226d2ac178b7efef6d8ca3223d61b2f78600370dc5b6bd739b31334234bb3a59",
+      "sha256": "1db2543f37ea95d534e9092f7e3a15610547a0f8bf474fa60bda91b865dafae4",
       "bytes": 6950
     },
     {
       "path": "styles.css",
-      "sha256": "1b5d4360617fdebc154b1894c845e4ec98a8bafd8040b106674b7fbe6a0226f9",
-      "bytes": 49549
+      "sha256": "17fa451e5f701170c6afed2b4af7036c9d9d5d3e5e18e21e52c9da3476b391e9",
+      "bytes": 49946
     },
     {
       "path": "script.js",
