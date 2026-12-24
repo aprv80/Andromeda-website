@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="title desc">
+<title id="title">Fictional plan resilience under selected market stress cases</title>
+<desc id="desc">Saved modeled funding rates through client age 90: original plan 85 percent; decline after work stop 65 percent; decline next year 55 percent; 2008-crisis proxy 38 percent. Not actual results or probabilities of a market crash.</desc>
+<rect width="1000" height="480" fill="#F3EEE3"/>
+<g font-family="Arial, sans-serif" fill="#153D32">
+<text x="30" y="35" font-size="19" font-weight="bold">FICTIONAL SAMPLE — OVERALL PLAN RESILIENCE</text>
+<text x="30" y="66" font-size="17">Saved modeled funding rates through client age 90</text>
+<text x="30" y="125" font-size="18" font-weight="bold">Original fictional plan</text>
+<text x="30" y="150" font-size="15" fill="#52665B">No extra stress shock</text>
+<rect x="350" y="108" width="560" height="35" rx="3" fill="#DBE2D7"/>
+<rect x="350" y="108" width="476" height="35" rx="3" fill="#153D32"/>
+<text x="925" y="133" font-size="22" font-weight="bold">85%</text>
+<text x="30" y="202" font-size="18" font-weight="bold">Decline after first work stop</text>
+<text x="30" y="227" font-size="15" fill="#52665B">-17.0% shock; client age 64</text>
+<rect x="350" y="185" width="560" height="35" rx="3" fill="#DBE2D7"/>
+<rect x="350" y="185" width="364" height="35" rx="3" fill="#987922"/>
+<text x="925" y="210" font-size="22" font-weight="bold">65%</text>
+<text x="30" y="279" font-size="18" font-weight="bold">Decline next projection year</text>
+<text x="30" y="304" font-size="15" fill="#52665B">-17.6% shock; client age 61</text>
+<rect x="350" y="262" width="560" height="35" rx="3" fill="#DBE2D7"/>
+<rect x="350" y="262" width="308" height="35" rx="3" fill="#987922"/>
+<text x="925" y="287" font-size="22" font-weight="bold">55%</text>
+<text x="30" y="356" font-size="18" font-weight="bold">2008-crisis proxy next year</text>
+<text x="30" y="381" font-size="15" fill="#52665B">-28.8% shock; client age 61</text>
+<rect x="350" y="339" width="560" height="35" rx="3" fill="#DBE2D7"/>
+<rect x="350" y="339" width="212.8" height="35" rx="3" fill="#9B342F"/>
+<text x="925" y="364" font-size="22" font-weight="bold">38%</text>
+<text x="350" y="425" font-size="15" text-anchor="middle">0%</text>
+<text x="490" y="425" font-size="15" text-anchor="middle">25%</text>
+<text x="630" y="425" font-size="15" text-anchor="middle">50%</text>
+<text x="770" y="425" font-size="15" text-anchor="middle">75%</text>
+<text x="910" y="425" font-size="15" text-anchor="middle">100%</text>
+<text x="30" y="461" font-size="15">Source: fictional report, page 3. Simulated outcomes, not forecasts or guarantees.</text>
+</g></svg>

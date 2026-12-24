@@ -2773,7 +2773,184 @@ footer {
 }
 
 /* Original brighter website gold; supplied logos and PDF palette remain unchanged. */
+.scenario-preview,
+.planning-faq {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 48px 7%;
+}
+
+.scenario-preview {
+    background: var(--paper);
+    border-top: 3px solid var(--gold);
+}
+
+.scenario-preview h2,
+.planning-faq h2 {
+    font-size: clamp(28px, 3.2vw, 38px);
+    line-height: 1.25;
+}
+
+.scenario-preview p,
+.planning-faq p {
+    max-width: 80ch;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.scenario-preview .scenario-limits { font-size: 12px; }
+.planning-faq details { border-top: 1px solid var(--line); padding: 18px 0; }
+.planning-faq details:last-child { border-bottom: 1px solid var(--line); }
+.planning-faq summary { cursor: pointer; color: var(--ink); font-size: 16px; font-weight: 600; line-height: 1.5; }
+.planning-faq summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
+.planning-faq details p { margin: 14px 0 0; }
+.planning-faq a { text-decoration: underline; text-underline-offset: 3px; }
+.article-content .planning-faq { padding: 12px 0 24px; }
+.article-content .planning-faq h2 { font-size: 29px; }
+
+@media (max-width: 560px) {
+    .scenario-preview,
+    .planning-faq { padding: 32px 25px; }
+    .article-content .planning-faq { padding: 12px 0 24px; }
+}
+
 :root {
     --gold: #d4af37;
     --lime: var(--gold);
+}
+
+/* Shared reading scale. Keep prose consistent without flattening headings,
+   prominent contact details, calculator totals or compact navigation. */
+:root {
+    --text-body: 1rem;
+    --text-supporting: .875rem;
+    --text-caption: .75rem;
+    --reading-line-height: 1.75;
+}
+
+body { font-size: var(--text-body); }
+
+main :is(p, li, label):not(:is(
+    .eyebrow, .article-meta, .article-referral-disclosure, .calculator-source,
+    .calc-error, .resource-disclaimer, .why-andromeda-source, .policy-note,
+    .scenario-limits, .result-label
+)),
+.scope-note,
+.contact-dialog p,
+.contact-dialog label {
+    font-size: var(--text-body);
+    line-height: var(--reading-line-height);
+}
+
+main :is(
+    .article-meta, .article-referral-disclosure, .calculator-source,
+    .calc-error, .resource-disclaimer, .why-andromeda-source, .policy-note,
+    .scenario-limits
+),
+main .scenario-preview .scenario-limits,
+.article-page .page-hero .article-meta,
+main :is(.article-note, .calc-assumptions) p,
+main .calculator-fields label,
+.calc-result .result-label,
+.calc-result dl,
+.hero-note,
+.retirement-questions-list li>span,
+.contact-form-fallback,
+.footer-main p {
+    font-size: var(--text-supporting);
+    line-height: var(--reading-line-height);
+}
+
+.eyebrow,
+.document-number,
+.image-caption,
+.service-summary-grid article>span,
+.why-andromeda-points article>span,
+.footer-bottom p,
+.footer-legal .footer-disclosures,
+.site-version {
+    font-size: var(--text-caption);
+    line-height: 1.6;
+}
+
+main .planning-faq summary,
+.calculator-fields input {
+    font-size: var(--text-body);
+}
+
+main :is(.text-link, .service-link, .article-read-link, .button) {
+    font-size: var(--text-supporting);
+}
+
+/* Supporting controls and navigation follow the same scale on every page. */
+main .plain-action,
+main .calculator-jumps,
+.footer-links {
+    font-size: var(--text-supporting);
+    line-height: 1.6;
+}
+
+main .sitemap-grid a {
+    font-size: var(--text-body);
+    line-height: var(--reading-line-height);
+}
+
+/* Selected fictional report excerpts, not a reproduction of the private report. */
+.sample-report-content { max-width: 1180px; margin: 0 auto; padding: 12px 7% 60px; }
+.sample-report-content h2 { font-size: clamp(25px, 2.6vw, 32px); line-height: 1.3; }
+.report-excerpt-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 32px; }
+.report-excerpt { padding: 28px; background: var(--paper); border-top: 3px solid var(--gold); min-width: 0; }
+.report-excerpt blockquote { margin: 20px 0 12px; padding-left: 16px; border-left: 2px solid var(--gold); }
+.report-excerpt blockquote p { color: var(--ink); }
+main .sample-report-content .sample-source { font-size: var(--text-supporting); line-height: 1.6; color: var(--muted); }
+.report-excerpt .text-link { white-space: normal; }
+.sample-report-next { padding-top: 8px; }
+.sample-report-next .sample-source { margin-top: 24px; }
+.sample-chart { margin: 24px 0; }
+.sample-chart>a { display: block; }
+.sample-chart img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.sample-chart figcaption { margin-top: 12px; font-size: var(--text-supporting); line-height: 1.75; color: var(--muted); }
+.sample-chart-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: 16px 28px; }
+.sample-enlarge { font-size: var(--text-supporting); text-decoration: underline; text-underline-offset: 4px; }
+.sample-report-actions { margin: 24px 0; }
+.sample-report-actions .button { white-space: normal; }
+main .sample-report-actions .sample-source { font-size: var(--text-supporting); line-height: 1.6; margin: 12px 0 0; color: var(--muted); }
+
+/* Service fit and one-click introductory booking, without loading the calendar early. */
+.who-we-help { max-width: 1180px; margin: 0 auto; padding: 48px 7%; }
+.who-we-help h2 { font-size: clamp(28px, 3.2vw, 38px); line-height: 1.25; }
+.who-we-help-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 28px 0; }
+.who-we-help-grid article { background: var(--paper); border-top: 3px solid var(--gold); padding: 24px; min-width: 0; }
+.who-we-help-grid h3 { font-size: 22px; margin: 0 0 12px; }
+.who-we-help-grid .text-link { white-space: normal; }
+main .who-we-help .who-we-help-note { font-size: var(--text-supporting); line-height: 1.75; }
+.who-we-help-note a { text-decoration: underline; text-underline-offset: 3px; }
+.booking-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
+.booking-actions .button,
+.hero .hero-booking { white-space: normal; }
+.booking-actions .secondary-button { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+.services-contact-options a { text-decoration: underline; text-underline-offset: 3px; }
+.onboarding-section { max-width: 1180px; margin: 0 auto; padding: 48px 7%; }
+.onboarding-section h2 { font-size: clamp(28px, 3.2vw, 38px); line-height: 1.25; }
+.onboarding-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; padding-left: 22px; }
+.onboarding-steps li { padding-left: 8px; min-width: 0; }
+.onboarding-steps li::marker { color: var(--ink); font-weight: 600; }
+.onboarding-steps h3 { font-size: 21px; margin: 0 0 12px; }
+.onboarding-steps a { text-decoration: underline; text-underline-offset: 3px; }
+main .onboarding-section .onboarding-note { font-size: var(--text-supporting); line-height: 1.75; }
+@media (max-width: 720px) {
+    .who-we-help-grid,
+    .onboarding-steps { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+    .who-we-help,
+    .onboarding-section { padding: 32px 25px; }
+}
+@media (max-width: 800px) {
+    .report-excerpt-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+    .sample-report-content { padding: 12px 25px 40px; }
+    .report-excerpt { padding: 22px; }
 }

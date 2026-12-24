@@ -1,93 +1,98 @@
 {
   "schema_version": 1,
-  "source_commit": "97979398bb5b85c6ae8a6c28b323bb7aa6b64178",
+  "source_commit": "46ff6ae0174ddd3ece01b5ced3a7fcc1778bf385",
   "requested_by": "aprv80",
-  "built_at_utc": "2026-12-16T20:51:56.677689+00:00",
+  "built_at_utc": "2026-12-24T15:45:41.978158+00:00",
   "files": [
     {
       "path": "index.html",
-      "sha256": "223c95027300fd02b61975d8f1ad426b6870154977ec5eb0497f780f00dd77b9",
-      "bytes": 21416
+      "sha256": "cd03dee67529fbf37683e2c198df77675a8fb94cdd1cb7c70b4f1f5b09a78604",
+      "bytes": 27750
     },
     {
       "path": "about.html",
-      "sha256": "af5532743b3d71d494ef62b6742f792484b46141f921885a7aac833af16608f6",
+      "sha256": "bbfa9edb1653d94f004c0cfbb86363b9ec3b410bd2c0a3fa6acbf0c5aaecd087",
       "bytes": 6354
     },
     {
+      "path": "sample-planning-report.html",
+      "sha256": "307277b671c3f4339fc74fc31befa7b3449784921ebe9c71fd274bcc3d0f4822",
+      "bytes": 15276
+    },
+    {
       "path": "articles.html",
-      "sha256": "9db7bed01290ed599baa8008988578a59b5d4d35f70b6dd0b3bf33eab0f5d9eb",
+      "sha256": "b195936013abc4a44fdd1d1290a68b60ce6f5e72f8f536557fff649fb2e53447",
       "bytes": 6256
     },
     {
       "path": "college-and-retirement-planning.html",
-      "sha256": "f9a9ab895d9f63b8aab4eb4d641b3e222f63fa20efddc21441d937a6a5439335",
-      "bytes": 10893
+      "sha256": "2722bde7b4217df873342cec860169413c1514d01f9a32157b70330239529b60",
+      "bytes": 12779
     },
     {
       "path": "roth-conversion-ladders.html",
-      "sha256": "007a65b92e2b6cf356d1c86988cd75ad196a1a0708b8606c4173add8c2c6e066",
+      "sha256": "0b3cf279ca1b47245504537bd79903ad6b820be4d04948fdfc5eb07f344a046f",
       "bytes": 10988
     },
     {
       "path": "retirement-strategies.html",
-      "sha256": "0bc7b6d4aa736614577a02ae0f7b999e0bdbe9a4eff04dbf2dadfc07ef112b4b",
-      "bytes": 18641
+      "sha256": "596d6825a8421c40915eae43188ed548a2a11664ea6c562c1422de295a80472a",
+      "bytes": 28818
     },
     {
       "path": "checklists.html",
-      "sha256": "40f322a7441ae68cadf6916bc1d26720a74077cab8c8cd86f150b9fb4f217529",
-      "bytes": 7486
+      "sha256": "8a7d3fa21013d1995ec99833e6d57d8630bff448a57ae6600b3a1d1018f9fcf2",
+      "bytes": 7882
     },
     {
       "path": "risk-questionnaire.html",
-      "sha256": "cc398591e69dcbad423f9df5669c819248dd9409811ece330f91cc129444c196",
+      "sha256": "fd556c37f81b23d6d7d8f38c25e937c6ba4bc7608e9d793f6cdd354e20e69a73",
       "bytes": 8563
     },
     {
       "path": "calculators.html",
-      "sha256": "6babe18a925ffbb36c8f96e0945000c29bae3885714b4c6aedc6c80bfddb0ce9",
-      "bytes": 18512
+      "sha256": "ecdb5fe0b8abab6e9e1255292437312cfa3ad95b33456110259d38d4d265c1a4",
+      "bytes": 18856
     },
     {
       "path": "contact.html",
-      "sha256": "9383807740f7cd1da90ef2117ee238cd568d49b8b8cfd33c69fe15f5082e3683",
+      "sha256": "fbaca99aa7d154ce55962eac90af3b41f055b4f9217548545f9efb654a697ce2",
       "bytes": 10603
     },
     {
       "path": "client-portal.html",
-      "sha256": "e2f607f1d3c21828305a539449c7aa77742a9b7812ecbe430d2529923c013fe4",
+      "sha256": "0a7376566428e7c953e412f5282e94eef3ad064a44a711bf362c4f3d26c6afe8",
       "bytes": 4513
     },
     {
       "path": "disclosures.html",
-      "sha256": "12fa22d2e41248b1095978cacf9474b80e3ecdac512d7a4a9ad6e96e7bde46e6",
+      "sha256": "9855d9a4faa678738a79a97119a6761551399507d81ba0808f0c5ce566245971",
       "bytes": 5231
     },
     {
       "path": "terms-and-conditions.html",
-      "sha256": "d81ca1c4a80bd7399926e1663c9a1558c67ca688066a9632c3e6eaacb734335e",
-      "bytes": 8102
+      "sha256": "1ca7af60a1a7f14a1251a22d587785ad00b615cdbc9ef3e77a3ad1351fa5a603",
+      "bytes": 8995
     },
     {
       "path": "privacy-policy.html",
-      "sha256": "ed5e75f6cd66b2c84d68a30ae89b2d0a70b09a56c9bc6a26d0f46430b1d9bfc3",
-      "bytes": 13101
+      "sha256": "5be89269571fd03e20983a28f3afad58904251928376a9fd67366c0a98a81920",
+      "bytes": 15198
     },
     {
       "path": "sitemap.html",
-      "sha256": "592aacc9094ab015003793cc09642f793cfa1a4dab62ceff9b4926e1d5373d32",
-      "bytes": 7131
+      "sha256": "f1c3639a97fd7ef2dd2d4dca38d09d46c9125b69515de400dd8cd82390730c60",
+      "bytes": 7305
     },
     {
       "path": "styles.css",
-      "sha256": "6072e2a2e44b7ef401d1082cf90e3fce2ff2ee994b7bd7a2e70ec2fae39cd9d3",
-      "bytes": 50626
+      "sha256": "01d37de235bf01d24f3824bf7b48258b3af77c3b940493dc3db79c3c317e0f3f",
+      "bytes": 57699
     },
     {
       "path": "script.js",
-      "sha256": "a7a4866dba2a9d5228455e5a5779bb0f2575fa772dbb0b32fd1fc24d21bb431a",
-      "bytes": 5431
+      "sha256": "bb0e9f53bb7e63091a9ed0019dd97264fcb4fe44e68ad8b79d8a6a064bc4f019",
+      "bytes": 7455
     },
     {
       "path": "checklists.js",
@@ -106,8 +111,8 @@
     },
     {
       "path": "sitemap.xml",
-      "sha256": "654aab7d3a1e428bdaae9757f635f8fa26c30a3f953e2ea58d4a77d1cae8fe39",
-      "bytes": 1112
+      "sha256": "1473c136697eac700df4229f17660cc75f484c1436143911ee0aa104900f06f8",
+      "bytes": 1188
     },
     {
       "path": "robots.txt",
@@ -123,6 +128,26 @@
       "path": "assets/andromeda-logo.webp",
       "sha256": "aa8cad194db36784243e0a297daf13e1db36a580db5eaf057994228254719ded",
       "bytes": 21464
+    },
+    {
+      "path": "assets/sample-report/retirement-outlook.webp",
+      "sha256": "1946c832a9fcc14737696e77235441bac8fc8e51961d60130d4480d7a6f1a0d5",
+      "bytes": 45030
+    },
+    {
+      "path": "assets/sample-report/retirement-timing.webp",
+      "sha256": "750778ac64cd678975d52a9a2a0bea1776c2890d24cf399998bfc9d8d155103b",
+      "bytes": 36828
+    },
+    {
+      "path": "assets/sample-report/college-funding.webp",
+      "sha256": "d0d8ec3b80404532e0c0d1a63af51a3d8eeac745b26d778c7b4332f8076eb9cc",
+      "bytes": 18602
+    },
+    {
+      "path": "assets/sample-report/plan-resilience.svg",
+      "sha256": "b86fa34ac87027059dd74e6e9c39d5f60d5933ba6ec4da3fe44b0f41466acef8",
+      "bytes": 2775
     },
     {
       "path": "assets/andrometa-orbital-1.webp",

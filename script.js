@@ -1,3 +1,55 @@
+// Website telephone clicks only; this is separate from calls placed via an ad.
+function gtag_report_conversion(url) {
+    if (typeof window.gtag !== 'function' || !/^tel:/i.test(url || '')) return true;
+    let navigated = false;
+    let fallback;
+    const continueCall = () => {
+        if (navigated) return;
+        navigated = true;
+        window.clearTimeout(fallback);
+        window.location.href = url;
+    };
+    // A blocked tag or a missing callback must never stop the call link working.
+    fallback = window.setTimeout(continueCall, 800);
+    try {
+        window.gtag('event', 'conversion', {
+            send_to: 'AW-18639339947/oFVHCJjmttMdEKuD97dF',
+            event_callback: continueCall,
+            event_timeout: 800
+        });
+        return false;
+    } catch (error) {
+        window.clearTimeout(fallback);
+        return true;
+    }
+}
+
+document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+    link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (!gtag_report_conversion(link.href)) event.preventDefault();
+    });
+});
+
+// Opening Microsoft Bookings is a booking start, not a confirmed appointment.
+function reportBookingStart() {
+    if (typeof window.gtag !== 'function') return;
+    try {
+        window.gtag('event', 'conversion', {
+            send_to: 'AW-18639339947/khshCMPrudMdEKuD97dF'
+        });
+    } catch (error) {
+        // Measurement must not interrupt the calendar or its new-tab fallback.
+    }
+}
+
+document.querySelectorAll('a[href^="https://bookings.cloud.microsoft/book/"]').forEach(link => {
+    link.addEventListener('click', event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        reportBookingStart();
+    });
+});
+
 const modal = document.querySelector('#modal');
 const content = document.querySelector('#modal-content');
 let previousFocus;
@@ -18,6 +70,7 @@ document.querySelectorAll('[data-dialog-target]').forEach(contactTrigger => {
     const contactDialog = document.getElementById(contactTrigger.dataset.dialogTarget);
     if (!contactDialog || typeof contactDialog.showModal !== 'function') return;
     contactTrigger.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         const frame = contactDialog.querySelector('iframe');
         if (!frame.hasAttribute('src')) frame.src = frame.dataset.src;
