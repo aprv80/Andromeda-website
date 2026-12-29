@@ -1,88 +1,88 @@
 {
   "schema_version": 1,
-  "source_commit": "46ff6ae0174ddd3ece01b5ced3a7fcc1778bf385",
+  "source_commit": "f8f3caff7a3f3aa643d71be4b1fc583b9ab800f8",
   "requested_by": "aprv80",
-  "built_at_utc": "2026-12-24T15:45:41.978158+00:00",
+  "built_at_utc": "2026-12-29T18:46:56.870270+00:00",
   "files": [
     {
       "path": "index.html",
-      "sha256": "cd03dee67529fbf37683e2c198df77675a8fb94cdd1cb7c70b4f1f5b09a78604",
-      "bytes": 27750
+      "sha256": "4eb83ace5ef81f0e0929fbe44f6013766db7a5b25ffbcfe2243f85c37a535ddf",
+      "bytes": 30265
     },
     {
       "path": "about.html",
-      "sha256": "bbfa9edb1653d94f004c0cfbb86363b9ec3b410bd2c0a3fa6acbf0c5aaecd087",
-      "bytes": 6354
+      "sha256": "dfaa3191db3319f0aa4d56bf0f259d8fa1d4e1cbb8463ec93d570f3bbf5f0b05",
+      "bytes": 9875
     },
     {
       "path": "sample-planning-report.html",
-      "sha256": "307277b671c3f4339fc74fc31befa7b3449784921ebe9c71fd274bcc3d0f4822",
-      "bytes": 15276
+      "sha256": "23af402cb6001a71888e0212632132b2aa22030a420bed1f518da09d9ae40c7a",
+      "bytes": 18491
     },
     {
       "path": "articles.html",
-      "sha256": "b195936013abc4a44fdd1d1290a68b60ce6f5e72f8f536557fff649fb2e53447",
-      "bytes": 6256
+      "sha256": "12b343239f321297f04d33b1425980ac6fc5b08bffdcb8cc0bb32d288dbacf58",
+      "bytes": 9893
     },
     {
       "path": "college-and-retirement-planning.html",
-      "sha256": "2722bde7b4217df873342cec860169413c1514d01f9a32157b70330239529b60",
-      "bytes": 12779
+      "sha256": "eb7c5b6ffbdb434918a52b6059b5c445ad01850735e0558f1741a7b27d37fc2e",
+      "bytes": 17010
     },
     {
       "path": "roth-conversion-ladders.html",
-      "sha256": "0b3cf279ca1b47245504537bd79903ad6b820be4d04948fdfc5eb07f344a046f",
-      "bytes": 10988
+      "sha256": "127e7491927317f521de0ac15d6978f54cd8c3c877b02cc4ea8589e569310aab",
+      "bytes": 15101
     },
     {
       "path": "retirement-strategies.html",
-      "sha256": "596d6825a8421c40915eae43188ed548a2a11664ea6c562c1422de295a80472a",
-      "bytes": 28818
+      "sha256": "cac5c700d472632ce977d63b0db0e6ba6a211be448555e297a09040279517e1f",
+      "bytes": 40188
     },
     {
       "path": "checklists.html",
-      "sha256": "8a7d3fa21013d1995ec99833e6d57d8630bff448a57ae6600b3a1d1018f9fcf2",
-      "bytes": 7882
+      "sha256": "10d1972b49f9ce5f2fc7582c755892ea4272e61688bbb98b88bdf93a54ade8f8",
+      "bytes": 11080
     },
     {
       "path": "risk-questionnaire.html",
-      "sha256": "fd556c37f81b23d6d7d8f38c25e937c6ba4bc7608e9d793f6cdd354e20e69a73",
-      "bytes": 8563
+      "sha256": "d574c66c2e6d58aae8de7540a5d6891d7474896eebc9b170731c2aef756c5c3b",
+      "bytes": 11796
     },
     {
       "path": "calculators.html",
-      "sha256": "ecdb5fe0b8abab6e9e1255292437312cfa3ad95b33456110259d38d4d265c1a4",
-      "bytes": 18856
+      "sha256": "2c3420b1183fb45f5b7b8ad7248912878c951d83eb3b00d26b4137fa5f13db2a",
+      "bytes": 22078
     },
     {
       "path": "contact.html",
-      "sha256": "fbaca99aa7d154ce55962eac90af3b41f055b4f9217548545f9efb654a697ce2",
-      "bytes": 10603
+      "sha256": "ba4133ab6a4b6e2c5d730e21fb2470d9e766e102d4fe5cc6abc3d8dc473ff255",
+      "bytes": 13892
     },
     {
       "path": "client-portal.html",
-      "sha256": "0a7376566428e7c953e412f5282e94eef3ad064a44a711bf362c4f3d26c6afe8",
-      "bytes": 4513
+      "sha256": "8103a964d4ae593758006b033a81789e8508ba15a78917a07df572d099f35282",
+      "bytes": 7651
     },
     {
       "path": "disclosures.html",
-      "sha256": "9855d9a4faa678738a79a97119a6761551399507d81ba0808f0c5ce566245971",
-      "bytes": 5231
+      "sha256": "281d3ad2035f33ac6e67bf041dad840cbcccf6dc6b1a2ea84567c1422a679df5",
+      "bytes": 8438
     },
     {
       "path": "terms-and-conditions.html",
-      "sha256": "1ca7af60a1a7f14a1251a22d587785ad00b615cdbc9ef3e77a3ad1351fa5a603",
-      "bytes": 8995
+      "sha256": "7a1e39ed450a58bfe77957491410d1253959edcdcbda6d664421fb37ddf8e373",
+      "bytes": 12164
     },
     {
       "path": "privacy-policy.html",
-      "sha256": "5be89269571fd03e20983a28f3afad58904251928376a9fd67366c0a98a81920",
-      "bytes": 15198
+      "sha256": "04fbf785d3763c9c9f77a2a0df5ecca4c9acb5faa9320ffd0626f800a5e908f6",
+      "bytes": 18392
     },
     {
       "path": "sitemap.html",
-      "sha256": "f1c3639a97fd7ef2dd2d4dca38d09d46c9125b69515de400dd8cd82390730c60",
-      "bytes": 7305
+      "sha256": "c40ab069a63730ef410361b58ec781da99dcde0a86f877a6708d08aee7a0e526",
+      "bytes": 10455
     },
     {
       "path": "styles.css",
@@ -116,8 +116,8 @@
     },
     {
       "path": "robots.txt",
-      "sha256": "2160d230937197d20840ceeee1b8131358ad96916995279cc43e42a29a397ffd",
-      "bytes": 72
+      "sha256": "e802b9357ebd53ff07e735847fb781318840516f6ed9accee1bf8256c84f88d2",
+      "bytes": 438
     },
     {
       "path": "assets/andromeda-monogram.png",
