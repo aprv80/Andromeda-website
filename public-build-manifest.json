@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source_commit": "f8f3caff7a3f3aa643d71be4b1fc583b9ab800f8",
+  "source_commit": "45b4e8aa0c984d6af50023bada343e86038f8d13",
   "requested_by": "aprv80",
-  "built_at_utc": "2026-12-29T18:46:56.870270+00:00",
+  "built_at_utc": "2027-01-02T06:29:52.366808+00:00",
   "files": [
     {
       "path": "index.html",
@@ -56,8 +56,8 @@
     },
     {
       "path": "contact.html",
-      "sha256": "ba4133ab6a4b6e2c5d730e21fb2470d9e766e102d4fe5cc6abc3d8dc473ff255",
-      "bytes": 13892
+      "sha256": "3d73aed92e37118ba88cbfb6ee8e81d94254f288f526d9f6000d4652b738dee2",
+      "bytes": 14062
     },
     {
       "path": "client-portal.html",
@@ -76,8 +76,8 @@
     },
     {
       "path": "privacy-policy.html",
-      "sha256": "04fbf785d3763c9c9f77a2a0df5ecca4c9acb5faa9320ffd0626f800a5e908f6",
-      "bytes": 18392
+      "sha256": "648b2338f18ae8b3a26c5a0aad57af7eee3b0de1b02bba3c49af3b534ff38a83",
+      "bytes": 18478
     },
     {
       "path": "sitemap.html",
